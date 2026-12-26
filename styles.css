@@ -15,6 +15,97 @@
   --transition: all 0.3s ease;
 }
 
+/* ========== ЛОКАЛЬНЫЕ ШРИФТЫ ========== */
+
+/* Cormorant Garamond */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-v21-cyrillic-ext_latin-300.woff2")
+    format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-v21-cyrillic-ext_latin-500.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-v21-cyrillic-ext_latin-600.woff2")
+    format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-v21-cyrillic-ext_latin-regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-v21-cyrillic-ext_latin-italic.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Montserrat */
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-v31-cyrillic-ext_latin-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-v31-cyrillic-ext_latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-v31-cyrillic-ext_latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-v31-cyrillic-ext_latin-regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-v31-cyrillic-ext_latin-italic.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
 /* ========== СБРОС ========== */
 * {
   margin: 0;
@@ -322,7 +413,7 @@ img {
   min-height: 600px;
   background:
     linear-gradient(rgba(35, 38, 29, 0.45), rgba(35, 38, 29, 0.7)),
-    url("images/living.jpg") center/cover no-repeat;
+    url("images/hero.jpg") center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
