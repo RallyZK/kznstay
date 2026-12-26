@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Квартира посуточно в Казани</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/flaticon.png"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="#" class="header-brand">
+          <img src="images/avatar.jpg" alt="Аватар" class="header-avatar" />
+          <div class="header-brand-text">
+            <span class="serif header-title title-desktop"
+              >Атмосферная квартира посуточно</span
+            >
+            <span class="serif header-title title-mobile"
+              >Квартира посуточно Казань</span
+            >
+            <span class="header-subtitle">Казань • Исторический район</span>
+          </div>
+        </a>
+
+        <nav class="header-nav" aria-label="Основная навигация">
+          <a href="#gallery">Фото</a>
+          <a href="#amenities">Удобства</a>
+          <a href="#location">Локация</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#booking">Бронирование</a>
+        </nav>
+
+        <div class="header-contacts">
+          <a
+            href="tel:+79930900308"
+            class="header-phone"
+            aria-label="Позвонить"
+          >
+            <i class="fa-solid fa-phone"></i>
+            <span class="phone-number">8 993 090-03-08</span>
+          </a>
+          <div class="header-socials">
+            <a
+              href="https://wa.me/79930900308"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              class="social-icon whatsapp"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a
+              href="https://t.me/+79930900308"
+              target="_blank"
+              rel="noopener"
+              aria-label="Telegram"
+              class="social-icon telegram"
+            >
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+          </div>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- МОБИЛЬНОЕ МЕНЮ -->
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#gallery">Галерея</a>
+      <a href="#amenities">Удобства</a>
+      <a href="#location">Локация</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#booking" class="nav-cta">Забронировать</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Атмосферная квартира<br />в историческом районе Казани</h1>
+        <p>
+          Дом с лепниной, высокими потолками и&nbsp;тихим двором.<br />В&nbsp;пешей
+          доступности от&nbsp;метро «Яшьлек»
+        </p>
+        <div class="hero-badges">
+          <span class="badge">2 комнаты</span>
+          <span class="badge">max 4 гостя</span>
+          <span class="badge">3 мин до Метро</span>
+          <span class="badge">2 ст.м. до Кремля</span>
+        </div>
+        <a href="#booking" class="btn">Забронировать</a>
+      </div>
+    </section>
+
+    <!-- ХОЗЯЙКА -->
+    <section id="host" class="host-section">
+      <div class="container">
+        <div class="host-wrapper">
+          <img
+            src="images/avatar.jpg"
+            alt="Девушка в татарском национальном костюме"
+            class="host-avatar"
+          />
+          <div class="host-info">
+            <h2>Исәнмесез! Здравствуйте!</h2>
+            <p>
+              С радостью приглашаем вас в уютную квартиру, где сочетаются
+              исторический шарм Казани и современный комфорт.
+            </p>
+            <p>
+              Здесь всё продумано для вашего отдыха: от мягкой кровати до
+              атмосферного освещения. Будем рады помочь с советами по лучшим
+              местам города и сделать ваше пребывание незабываемым.
+            </p>
+            <p><b>Рәхим итегез! Добро пожаловать!</b></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Интерьер и атмосфера</h2>
+          <div class="ornament-divider">
+            <span class="tulip-icon" aria-hidden="true">
+              <!-- SVG тюльпан -->
+              <svg
+                viewBox="0 0 736 736"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#A64438"
+              >
+                <g transform="translate(0,736) scale(0.1,-0.1)">
+                  <path
+                    d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27
+          -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265
+          -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8
+          -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18
+          12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24
+          -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400
+          132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22
+          52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83
+          502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252
+          85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38
+          3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195
+          -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477
+          -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57
+          54z"
+                  />
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p>Нажмите на комнату, чтобы посмотреть больше фото</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-room="bedroom" data-title="Спальня">
+            <img src="images/bedroom.jpg" alt="Спальня с кроватью Queen Size" />
+            <div class="gallery-caption">Спальня</div>
+          </div>
+          <div class="gallery-item" data-room="living" data-title="Гостиная">
+            <img src="images/living.jpg" alt="Гостиная с диваном" />
+            <div class="gallery-caption">Гостиная</div>
+          </div>
+          <div class="gallery-item" data-room="kitchen" data-title="Кухня">
+            <img src="images/kitchen.jpg" alt="Кухня" />
+            <div class="gallery-caption">Кухня</div>
+          </div>
+          <div
+            class="gallery-item"
+            data-room="bath"
+            data-title="Ванная комната"
+          >
+            <img src="images/bath.jpg" alt="Ванная комната" />
+            <div class="gallery-caption">Санузел</div>
+          </div>
+          <div
+            class="gallery-item"
+            data-room="dining"
+            data-title="Обеденная зона"
+          >
+            <img src="images/dining.jpg" alt="Обеденная зона" />
+            <div class="gallery-caption">Обеденный стол</div>
+          </div>
+          <div class="gallery-item" data-room="corridor" data-title="Коридор">
+            <img src="images/corridor.jpg" alt="Коридор" />
+            <div class="gallery-caption">Коридор</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- УДОБСТВА -->
+    <section id="amenities" class="amenities-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Всё для комфортного проживания</h2>
+          <div class="ornament-divider">
+            <span class="tulip-icon" aria-hidden="true">
+              <!-- SVG тюльпан -->
+              <svg
+                viewBox="0 0 736 736"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#A64438"
+              >
+                <g transform="translate(0,736) scale(0.1,-0.1)">
+                  <path
+                    d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27
+          -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265
+          -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8
+          -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18
+          12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24
+          -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400
+          132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22
+          52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83
+          502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252
+          85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38
+          3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195
+          -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477
+          -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57
+          54z"
+                  />
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p>Мы предусмотрели мелочи, чтобы вы чувствовали себя как дома</p>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-card">
+            <i class="fa-solid fa-bed"></i>
+            <h4>Комфортный сон</h4>
+            <p>
+              Кровать Queen Size и мягкий широкий диван (160 см в разложенном
+              состоянии) ещё для двух гостей
+            </p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-fire"></i>
+            <h4>Горячая вода 24/7</h4>
+            <p>
+              Современный санузел с тропическим душем, горячая вода в любое
+              время года от газовой колонки
+            </p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-utensils"></i>
+            <h4>Кухня и техника</h4>
+            <p>
+              Wi-Fi, стиральная машина, фен, утюг, плита, СВЧ-печь, холодильник,
+              вся необходимая посуда для готовки, чай, кофе и не только
+            </p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-building"></i>
+            <h4>Исторический район</h4>
+            <p>
+              Кирпичный дом с толстыми стенами, лепниной и высокими потолками.
+              Тихий зелёный двор
+            </p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-wind"></i>
+            <h4>Климат-контроль</h4>
+            <p>
+              Кондиционеры в каждой комнате — свежо и комфортно в любую погоду
+            </p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-bus"></i>
+            <h4>Транспортная доступность</h4>
+            <p>3 мин пешком до метро «Яшьлек», 15 мин до Кремля (2 станции)</p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-laptop"></i>
+            <h4>Рабочие зоны</h4>
+            <p>Два письменных стола для комфортной работы за компьютером</p>
+          </div>
+          <div class="amenity-card">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <h4>Макияжная зона</h4>
+            <p>Макияжная зона с подсветкой и пуфиком</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЛОКАЦИЯ + КАК ДОБРАТЬСЯ -->
+    <section id="location" class="location-section">
+      <div class="container">
+        <h2 class="location-title">Идеальное расположение</h2>
+        <div class="ornament-divider">
+          <span class="tulip-icon" aria-hidden="true">
+            <!-- SVG тюльпан -->
+            <svg
+              viewBox="0 0 736 736"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="#A64438"
+            >
+              <g transform="translate(0,736) scale(0.1,-0.1)">
+                <path
+                  d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27
+          -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265
+          -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8
+          -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18
+          12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24
+          -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400
+          132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22
+          52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83
+          502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252
+          85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38
+          3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195
+          -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477
+          -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57
+          54z"
+                />
+              </g>
+            </svg>
+          </span>
+        </div>
+        <p class="location-subtitle">Всё самое важное рядом</p>
+
+        <div class="location-layout">
+          <ul class="location-list">
+            <li class="location-item">
+              <i class="fa-solid fa-train-subway"></i>
+              <div>
+                <strong>3 минуты пешком до метро «Яшьлек»</strong>
+                <span>Удобно добираться из аэропорта и вокзала</span>
+              </div>
+            </li>
+            <li class="location-item">
+              <i class="fa-solid fa-landmark"></i>
+              <div>
+                <strong>15 минут до Казанского Кремля</strong>
+                <span>Всего 2 станции на метро или приятная прогулка</span>
+              </div>
+            </li>
+            <li class="location-item">
+              <i class="fa-solid fa-tree"></i>
+              <div>
+                <strong>Тихий зелёный двор</strong>
+                <span>В окна смотрит зелень деревьев, нет шума дорог</span>
+              </div>
+            </li>
+            <li class="location-item">
+              <i class="fa-solid fa-mug-hot"></i>
+              <div>
+                <strong>Развитая инфраструктура</strong>
+                <span>Кафе, магазины и достопримечательности рядом</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="location-map" id="locationMap">
+            <div class="location-map__placeholder" id="mapPlaceholder">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <p>Нажмите, чтобы загрузить карту</p>
+              <button
+                type="button"
+                class="location-map__btn"
+                onclick="loadMap()"
+              >
+                ПОКАЗАТЬ КАРТУ
+              </button>
+            </div>
+            <div
+              class="location-map__container"
+              id="mapContainer"
+              style="display: none"
+            ></div>
+          </div>
+        </div>
+        <!-- КАК ДОБРАТЬСЯ -->
+        <div class="directions-toggle-wrap">
+          <button
+            type="button"
+            class="btn directions-toggle"
+            id="directionsToggle"
+            aria-expanded="false"
+            aria-controls="directionsBlock"
+          >
+            <i class="fa-solid fa-route"></i>
+            Как добраться до квартиры
+            <i class="fa-solid fa-chevron-down toggle-chevron"></i>
+          </button>
+        </div>
+
+        <div class="directions-block" id="directionsBlock" hidden>
+          <div class="directions-grid">
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-plane"></i>
+                  От аэропорта
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>
+                    На электричке до ж/д Вокзала Казань-1 / Казань Пассажирская,
+                    как доехать от вокзала смотри пункт ниже
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-train"></i>
+                  От ж/д Вокзала Казань-1 / Казань Пассажирская
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>
+                    На трамвае №1 до ост. ул. Усманова (оптимальный вариант)
+                  </li>
+                  <li>
+                    На автобусе 10а до ост. Восстания (ехать придется чуть
+                    дольше)
+                  </li>
+                  <li>
+                    Также можно дойти до ост. ул. Чернышевского, сесть на
+                    автобус 47 или 6 и доехать до ост. ст.м. Яшьлек
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-train-subway"></i>
+                  От ж/д Вокзала Казань-2 / Северный вокзал
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>На метро прямо из здания вокзала до ст.м. Яшьлек</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-bus"></i>
+                  От автовокзала
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>На автобусе 6 (до ост. ст.м. Яшьлек) — оптимальный</li>
+                  <li>На трамвае №1 (до ост. ул. Усманова)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-bus-simple"></i>
+                  От автовокзала Южный
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>На автобусе 22 до ост. ст.м. Яшьлек</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="direction-card">
+              <button class="accordion-header" aria-expanded="false">
+                <span class="accordion-title">
+                  <i class="fa-solid fa-bus-simple"></i>
+                  От автовокзала Восточный
+                </span>
+                <i class="fa-solid fa-chevron-down accordion-chevron"></i>
+              </button>
+              <div class="accordion-body">
+                <ul>
+                  <li>На автобусе 33 до ост. ст.м. Яшьлек</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Отзывы гостей</h2>
+          <div class="ornament-divider">
+            <span class="tulip-icon" aria-hidden="true">
+              <!-- SVG тюльпан -->
+              <svg
+                viewBox="0 0 736 736"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#A64438"
+              >
+                <g transform="translate(0,736) scale(0.1,-0.1)">
+                  <path
+                    d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27
+          -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265
+          -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8
+          -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18
+          12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24
+          -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400
+          132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22
+          52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83
+          502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252
+          85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38
+          3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195
+          -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477
+          -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57
+          54z"
+                  />
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p>Нам доверяют — почитайте, что пишут гости после проживания</p>
+        </div>
+
+        <div class="reviews-slider">
+          <button
+            class="reviews-arrow prev"
+            id="reviewsPrev"
+            aria-label="Назад"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="reviews-track" id="reviewsTrack">
+            <div class="review-slide">
+              <img
+                src="images/reviews/review-1.jpg"
+                alt="Отзыв гостя 1"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide">
+              <img
+                src="images/reviews/review-2.jpg"
+                alt="Отзыв гостя 2"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide">
+              <img
+                src="images/reviews/review-3.jpg"
+                alt="Отзыв гостя 3"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide">
+              <img
+                src="images/reviews/review-4.jpg"
+                alt="Отзыв гостя 4"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide">
+              <img
+                src="images/reviews/review-5.jpg"
+                alt="Отзыв гостя 5"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <button
+            class="reviews-arrow next"
+            id="reviewsNext"
+            aria-label="Вперёд"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="reviews-dots" id="reviewsDots"></div>
+
+        <p class="reviews-hint">
+          <i class="fa-solid fa-hand-pointer"></i>
+          Листайте отзывы свайпом или стрелками
+        </p>
+      </div>
+    </section>
+
+    <!-- БРОНИРОВАНИЕ (тёмный фон) -->
+    <section id="booking" class="booking-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Забронировать квартиру</h2>
+          <div class="ornament-divider">
+            <span class="tulip-icon" aria-hidden="true">
+              <!-- SVG тюльпан -->
+              <svg
+                viewBox="0 0 736 736"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#A64438"
+              >
+                <g transform="translate(0,736) scale(0.1,-0.1)">
+                  <path
+                    d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27 -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265 -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8 -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18 12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24 -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400 132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22 52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83 502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252 85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38 3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195 -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477 -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57 54z"
+                  />
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p>
+            Свяжитесь удобным для вас способом. При бронировании уточняйте даты
+            и&nbsp;количество&nbsp;гостей.
+          </p>
+        </div>
+
+        <!-- Блок с ценой -->
+        <div class="booking-price">
+          <div class="booking-price__main">
+            <span class="booking-price__label">Стоимость</span>
+            <span class="booking-price__value">от 5 000 ₽</span>
+            <span class="booking-price__unit">за сутки</span>
+          </div>
+          <ul class="booking-price__list">
+            <li>Минимальный срок аренды — <strong>2&nbsp;суток</strong></li>
+            <li>В выходные и праздничные дни цена может меняться</li>
+            <li>
+              При заселении взимается <strong>залог</strong>; возвращается после
+              выезда и&nbsp;уборки
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-buttons">
+          <a href="tel:+79930900308" class="btn btn-phone">
+            <i class="fa-solid fa-phone"></i> 8 993 090-03-08
+          </a>
+          <a
+            href="https://wa.me/79930900308"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-whatsapp"
+          >
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+          </a>
+          <a
+            href="https://t.me/+79930900308"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-telegram"
+          >
+            <i class="fa-brands fa-telegram"></i> Telegram
+          </a>
+        </div>
+
+        <p class="booking-note">
+          Нажмите на кнопку, чтобы позвонить или написать&nbsp;сообщение
+        </p>
+      </div>
+    </section>
+
+    <!-- ПРАВИЛА (светлый фон) -->
+    <section id="rules" class="rules-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Правила заселения и&nbsp;проживания</h2>
+          <div class="ornament-divider">
+            <span class="tulip-icon" aria-hidden="true">
+              <!-- SVG тюльпан -->
+              <svg
+                viewBox="0 0 736 736"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#A64438"
+              >
+                <g transform="translate(0,736) scale(0.1,-0.1)">
+                  <path
+                    d="M3642 6207 c-5 -7 -15 -28 -21 -48 -17 -52 -75 -145 -130 -209 -27
+          -31 -138 -145 -248 -255 -222 -222 -305 -333 -382 -510 -45 -102 -91 -265
+          -91 -322 0 -30 -3 -34 -17 -28 -143 60 -243 84 -383 91 -122 7 -318 -8
+          -434 -32 -223 -46 -476 -174 -609 -307 -65 -65 -97 -112 -97 -143 0 -18
+          12 -25 73 -43 154 -45 268 -121 416 -273 152 -158 216 -294 315 -673 24
+          -93 67 -251 95 -350 28 -99 61 -216 73 -260 31 -117 106 -308 156 -400
+          132 -240 358 -459 587 -566 133 -62 185 -72 395 -73 169 -1 191 1 256 22
+          52 17 77 21 90 14 28 -15 168 -40 259 -46 93 -7 241 13 337 44 247 83
+          502 307 666 586 59 98 139 305 177 456 9 35 43 155 75 268 32 113 70 252
+          85 310 101 404 199 585 411 761 119 99 179 135 284 169 52 17 98 34 102 38
+          3 4 0 25 -7 47 -21 60 -150 180 -269 250 -202 119 -379 174 -621 195
+          -235 21 -414 0 -581 -68 l-50 -20 -13 76 c-25 150 -102 340 -193 477
+          -63 93 -145 184 -348 385 -193 191 -260 277 -301 383 -22 57 -40 75 -57
+          54z"
+                  />
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p>
+            Пожалуйста, ознакомьтесь с правилами — так отдых будет комфортным
+            для всех
+          </p>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-card">
+            <div class="rule-card__icon"><i class="fa-solid fa-clock"></i></div>
+            <h4>Заезд и выезд</h4>
+            <ul>
+              <li><strong>Заезд:</strong> после 14:00</li>
+              <li><strong>Выезд:</strong> до 12:00</li>
+              <li>Ключи передаются при заселении</li>
+              <li>
+                Ранний заезд и поздний выезд — по&nbsp;возможности, уточняйте
+                заранее
+              </li>
+            </ul>
+          </div>
+          <div class="rule-card">
+            <div class="rule-card__icon">
+              <i class="fa-solid fa-id-card"></i>
+            </div>
+            <h4>Условия заселения</h4>
+            <ul>
+              <li>Минимальный срок аренды - <strong>2 суток</strong></li>
+              <li>Максимум <strong>4&nbsp;гостя</strong></li>
+              <li>
+                При заселении взимается залог; возвращается после выезда гостей
+                и уборки квартиры
+              </li>
+              <li>При заселении нужны паспорта всех гостей</li>
+            </ul>
+          </div>
+          <div class="rule-card">
+            <div class="rule-card__icon">
+              <i class="fa-solid fa-ban-smoking"></i>
+            </div>
+            <h4>Ограничения</h4>
+            <ul>
+              <li>
+                Детей <strong>до 18 лет</strong> без законных представителей
+                <strong>не&nbsp;заселяем</strong>
+              </li>
+              <li>Курение в квартире <strong>запрещено!</strong></li>
+              <li>
+                Шумные вечеринки и мероприятия <strong>запрещены!</strong>
+              </li>
+              <li>
+                Соблюдайте тишину
+                <strong>с&nbsp;22:00&nbsp;до&nbsp;8:00</strong>
+              </li>
+            </ul>
+          </div>
+          <div class="rule-card">
+            <div class="rule-card__icon"><i class="fa-solid fa-paw"></i></div>
+            <h4>Животные</h4>
+            <ul>
+              <li>
+                Размещение с питомцами —
+                <strong>по&nbsp;предварительному согласованию</strong>
+              </li>
+              <li>Доплата и правила уточняются индивидуально</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="rules-note">
+          <i class="fa-solid fa-circle-info"></i>
+          Полные правила и депозит обсуждаются при бронировании. Спасибо за
+          понимание и бережное отношение к дому!
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h3 class="footer-title">Рәхим итегез!</h3>
+          <p class="footer-sub">Добро пожаловать!</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Адрес</h4>
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            г. Казань, м. «Яшьлек», ул. Тунакова, 43А
+          </p>
+          <p class="footer-note">
+            Точный адрес и инструкции по заселению — после подтверждения брони
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <p>
+            <a href="tel:+79930900308" class="footer-link">
+              <i class="fa-solid fa-phone"></i> 8 993 090-03-08
+            </a>
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://wa.me/79930900308"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              class="footer-social whatsapp"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a
+              href="https://t.me/+79930900308"
+              target="_blank"
+              rel="noopener"
+              aria-label="Telegram"
+              class="footer-social telegram"
+            >
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>2027 | Сделано с любовью к городу и гостям</p>
+      </div>
+    </footer>
+
+    <!-- ЛАЙТБОКС -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-overlay" id="lightboxOverlay"></div>
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="lightbox-header">
+          <span id="lightboxTitle"></span>
+          <span class="lightbox-counter" id="lightboxCounter"></span>
+        </div>
+        <div class="lightbox-stage">
+          <button
+            class="lightbox-arrow prev"
+            id="lightboxPrev"
+            aria-label="Назад"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <img src="" alt="" id="lightboxImage" />
+          <button
+            class="lightbox-arrow next"
+            id="lightboxNext"
+            aria-label="Вперёд"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      function loadMap() {
+        document.getElementById("mapPlaceholder").style.display = "none";
+        var container = document.getElementById("mapContainer");
+        container.style.display = "block";
+        document.getElementById("locationMap").classList.add("is-loaded");
+
+        var script = document.createElement("script");
+        script.type = "text/javascript";
+        script.charset = "utf-8";
+        script.async = true;
+        script.src =
+          "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aa8a9728802d736e65301a8bebdece27c726746d92ff5ddd413d18c0ba67e17c8&width=100%25&height=493&lang=ru_RU&scroll=true";
+        container.appendChild(script);
+      }
+    </script>
+  </body>
+</html>
