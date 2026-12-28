@@ -362,6 +362,15 @@ img {
   transform: translateY(-2px);
 }
 
+.social-icon.email {
+  background: var(--wood-brown);
+}
+
+.social-icon.email:hover {
+  background: var(--gold);
+  transform: translateY(-2px);
+}
+
 .menu-toggle {
   display: none;
   background: none;
@@ -512,6 +521,16 @@ img {
 
 .btn-telegram:hover {
   background-color: #006699;
+}
+
+.btn-email {
+  background-color: var(--wood-brown);
+  box-shadow: 0 4px 15px var(--olive-medium);
+}
+
+.btn-email:hover {
+  background-color: var(--gold);
+  transform: translateY(-2px);
 }
 
 /* ========== КОНТЕЙНЕР ========== */
@@ -1134,13 +1153,38 @@ section {
 .booking-section .ornament-divider .tulip-icon svg path {
   fill: var(--gold);
 }
-
 .contact-buttons {
   display: flex;
-  gap: 20px;
+  gap: 12px;
   justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 30px;
+  flex-wrap: wrap; /* разрешаем перенос */
+  margin: 30px auto 0;
+  max-width: 720px;
+}
+
+.contact-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 560px; /* подберите по ширине рамки */
+  margin: 30px auto 0;
+}
+
+.contact-buttons .btn {
+  width: 100%;
+  padding: 14px 12px;
+  font-size: 0.85rem;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.contact-buttons .btn i {
+  margin-right: 0;
 }
 
 .booking-note {
@@ -1454,6 +1498,16 @@ section {
 .footer-social.telegram:hover {
   background: #0088cc;
   transform: translateY(-2px);
+}
+
+.footer-social.email {
+  background: var(--wood-brown);
+}
+
+.footer-social.email:hover {
+  background: var(--gold);
+  transform: translateY(-2px);
+  color: var(--olive-dark);
 }
 
 .footer-bottom {
@@ -1943,7 +1997,7 @@ section {
 }
 
 /* ≤450px: смена текста в хедере */
-@media (max-width: 450px) {
+@media (max-width: 500px) {
   .header-brand-text .title-desktop {
     display: none;
   }
