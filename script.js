@@ -65,6 +65,31 @@ document.addEventListener("DOMContentLoaded", function () {
     ],
   };
 
+  /* ===== ПРЕЛОАДЕР ФОТО ГАЛЕРЕИ ===== */
+  document.querySelectorAll(".gallery-item").forEach(function (item) {
+    const img = item.querySelector("img");
+    if (!img) return;
+
+    function markLoaded() {
+      item.classList.add("is-loaded");
+      item.classList.remove("is-error");
+    }
+
+    function markError() {
+      item.classList.add("is-error");
+      item.classList.remove("is-loaded");
+    }
+
+    // Если картинка уже загружена из кеша
+    if (img.complete) {
+      if (img.naturalWidth > 0) markLoaded();
+      else markError();
+    } else {
+      img.addEventListener("load", markLoaded);
+      img.addEventListener("error", markError);
+    }
+  });
+
   /* ===== СЛАЙДЕР ОТЗЫВОВ ===== */
   const reviewsTrack = document.getElementById("reviewsTrack");
   const reviewsPrev = document.getElementById("reviewsPrev");
@@ -291,6 +316,12 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
+
+  if (lightboxImage) {
+    lightboxImage.addEventListener("load", function () {
+      lightboxImage.classList.add("is-loaded");
+    });
+  }
 
   if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
   if (lightboxOverlay) lightboxOverlay.addEventListener("click", closeLightbox);

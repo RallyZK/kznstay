@@ -669,6 +669,71 @@ section {
   transform: scale(1.05);
 }
 
+/* Прелоадер для фото галереи */
+.gallery-item {
+  background: #e9e3d6; /* фон, пока грузится */
+}
+
+.gallery-item .gallery-loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.gallery-item .gallery-loader::after {
+  content: "";
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid rgba(166, 68, 56, 0.2);
+  border-top-color: var(--terracotta);
+  animation: gallerySpin 0.8s linear infinite;
+}
+
+@keyframes gallerySpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Пока картинка не загружена — скрываем её и показываем лоадер */
+.gallery-item img {
+  opacity: 0;
+  transition:
+    opacity 0.45s ease,
+    transform 0.5s ease;
+}
+
+.gallery-item.is-loaded img {
+  opacity: 1;
+}
+
+.gallery-item.is-loaded .gallery-loader {
+  opacity: 0;
+}
+
+/* Если фото не загрузилось — показываем заглушку */
+.gallery-item.is-error {
+  background: var(--beige-light);
+}
+
+.gallery-item.is-error .gallery-loader::after {
+  display: none;
+}
+
+.gallery-item.is-error .gallery-loader::before {
+  content: "\f03e";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 2rem;
+  color: var(--gold);
+}
+
 .gallery-caption {
   position: absolute;
   bottom: 0;
@@ -1659,6 +1724,15 @@ section {
 .lightbox-thumbs img.active {
   opacity: 1;
   border-color: var(--terracotta);
+}
+
+#lightboxImage {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#lightboxImage.is-loaded {
+  opacity: 1;
 }
 
 /* ========== АДАПТИВНОСТЬ ========== */
